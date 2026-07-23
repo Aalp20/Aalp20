@@ -42,8 +42,6 @@ ROS 2
 * 🦾 Robot kol sistemleri
 * 🧠 Otonomi algoritmaları
 * 📡 Sensör verilerinin işlenmesi
-* 🛡️ Robotik güvenlik sistemleri
-* 🏭 Dark Factory / Akıllı fabrika simülasyonları
 
 bulunuyor.
 
@@ -87,8 +85,7 @@ My main focus is developing autonomous robotic systems using **ROS 2**, particul
 * 🗺️ Autonomous navigation using **Nav2**
 * 🦾 Robotic motion planning with **MoveIt 2**
 * 🚗 Autonomous Guided Vehicles (AGVs)
-* 🛡️ Sensor monitoring and robotic safety systems
-* 🏭 Dark Factory simulations combining autonomous mobile robots and robotic arms
+* 📡 Sensor monitoring 
 
 ---
 
