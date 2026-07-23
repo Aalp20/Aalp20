@@ -24,7 +24,7 @@
 
 ### 🧠 İlgi Alanlarım
 
-`Autonomous Systems` • `ROS 2` • `Robotics` • `AGV` • `Navigation` • `Industrial Robotics`
+`Autonomous Systems` • `ROS 2` • `Robotics` • `AGV` • `Navigation` • `Industrial Robotics` • `UGV` 
 
 ---
 
@@ -88,7 +88,7 @@ Uçuş, kullanıcı ve rezervasyon yönetimini içeren **C# ve SQL Server tabanl
 
 ### 🧠 Interests
 
-`Autonomous Systems` • `ROS 2` • `Robotics` • `AGV` • `Navigation` • `Industrial Robotics`
+`Autonomous Systems` • `ROS 2` • `Robotics` • `AGV` • `Navigation` • `Industrial Robotics` • `UGV` 
 
 ---
 
