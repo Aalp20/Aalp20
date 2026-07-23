@@ -12,23 +12,29 @@
 
 # 🇹🇷 Türkçe
 
-## 👨‍💻 Hakkımda
+## 👨‍💻 Ben Kimim?
 
 🎓 **Kocaeli Üniversitesi Yazılım Mühendisliği** 2. sınıf öğrencisiyim.
 
-🏢 Şu anda **Kordsa** bünyesinde staj yapıyorum.
+🏢 **Kordsa** bünyesinde staj yapıyorum.
 
-🤖 Aynı zamanda **KILAVUZ TAISAT – İKA Ekibi** içerisinde **Otonomi Algoritma Geliştirici** olarak görev alıyorum.
-
-🚀 Özellikle **otonom sistemler, robotik ve ROS 2** üzerine kendimi geliştiriyorum.
-
-### 🧠 İlgi Alanlarım
-
-`Autonomous Systems` • `ROS 2` • `Robotics` • `AGV` • `Navigation` • `Industrial Robotics` • `UGV` 
+🤖 **KILAVUZ TAISAT – İKA Ekibi** içerisinde **Otonomi Algoritma Geliştirici** olarak görev alıyorum.
 
 ---
 
-## 🛠️ Teknolojiler
+## 🚀 Şu Anda Ne Üzerinde Çalışıyorum?
+
+Otonom sistemler ve robotik alanında kendimi geliştiriyorum.
+
+Şu anda ağırlıklı olarak:
+
+`ROS 2` • `Nav2` • `MoveIt 2` • `Autonomous Systems` • `AGV`
+
+teknolojileri ve konuları üzerinde çalışıyorum.
+
+---
+
+## 🛠️ Hangi Teknolojileri Kullanıyorum?
 
 **Programlama**
 
@@ -38,61 +44,37 @@
 
 `ROS 2` • `Nav2` • `MoveIt 2`
 
-**Web**
+**Web & Veritabanı**
 
-`HTML` • `CSS` • `JavaScript`
+`HTML` • `CSS` • `SQL` • `MySQL`
 
-**Veritabanı**
+**Araçlar & Ortam**
 
-`SQL` • `MySQL`
-
-**Ortam**
-
-`Linux` • `Ubuntu` • `Git` • `GitHub`
-
----
-
-## 🚀 Öne Çıkan Projeler
-
-### 🏭 Dark Factory Simulation
-
-ROS 2 tabanlı; **otonom AGV'ler ve sabit robot kollarının** birlikte çalıştığı akıllı fabrika simülasyonu.
-
-`ROS 2` `Nav2` `MoveIt 2` `Python`
-
-### 🚆 RailwayAPP
-
-Uluslararası demiryolu operasyonlarını modellemek için geliştirilmiş **C# ve MySQL tabanlı** masaüstü yönetim sistemi.
-
-`C#` `Windows Forms` `MySQL` `SQL`
-
-### ✈️ Plane Ticket Reservation System
-
-Uçuş, kullanıcı ve rezervasyon yönetimini içeren **C# ve SQL Server tabanlı** uçak bileti rezervasyon sistemi.
-
-`C#` `SQL Server` `OOP` `.NET`
+`Git` • `GitHub` • `Linux` • `Ubuntu`
 
 ---
 
 # 🇬🇧 English
 
-## 👨‍💻 About Me
+## 👨‍💻 Who Am I?
 
 🎓 I'm a second-year **Software Engineering student at Kocaeli University**.
 
-🏢 Currently working as an intern at **Kordsa**.
+🏢 I'm currently an intern at **Kordsa**.
 
-🤖 I'm also an **Autonomy Algorithm Developer** in the **UGV Team at KILAVUZ TAISAT**.
-
-🚀 My main interests are **autonomous systems, robotics and ROS 2**.
-
-### 🧠 Interests
-
-`Autonomous Systems` • `ROS 2` • `Robotics` • `AGV` • `Navigation` • `Industrial Robotics` • `UGV` 
+🤖 I also work as an **Autonomy Algorithm Developer** in the **UGV Team at KILAVUZ TAISAT**.
 
 ---
 
-## 🛠️ Tech Stack
+## 🚀 What Am I Currently Working On?
+
+I'm currently improving my skills in autonomous systems and robotics, mainly focusing on:
+
+`ROS 2` • `Nav2` • `MoveIt 2` • `Autonomous Systems` • `AGV`
+
+---
+
+## 🛠️ What Tools & Technologies Do I Use?
 
 **Programming**
 
@@ -102,39 +84,13 @@ Uçuş, kullanıcı ve rezervasyon yönetimini içeren **C# ve SQL Server tabanl
 
 `ROS 2` • `Nav2` • `MoveIt 2`
 
-**Web**
+**Web & Database**
 
-`HTML` • `CSS` • `JavaScript`
+`HTML` • `CSS` • `SQL` • `MySQL`
 
-**Database**
+**Tools & Environment**
 
-`SQL` • `MySQL`
-
-**Environment**
-
-`Linux` • `Ubuntu` • `Git` • `GitHub`
-
----
-
-## 🚀 Featured Projects
-
-### 🏭 Dark Factory Simulation
-
-A ROS 2-based smart factory simulation where **autonomous AGVs and robotic arms** operate together.
-
-`ROS 2` `Nav2` `MoveIt 2` `Python`
-
-### 🚆 RailwayAPP
-
-A **C# and MySQL-based** desktop management system designed to model international railway operations.
-
-`C#` `Windows Forms` `MySQL` `SQL`
-
-### ✈️ Plane Ticket Reservation System
-
-A **C# and SQL Server-based** airline reservation system for managing flights, users and reservations.
-
-`C#` `SQL Server` `OOP` `.NET`
+`Git` • `GitHub` • `Linux` • `Ubuntu`
 
 ---
 
