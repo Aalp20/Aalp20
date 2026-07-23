@@ -1,69 +1,76 @@
-👋 Merhaba, Ben Alper!
+<div align="center">
+
+# 👋 Merhaba, Ben Alper | Hi, I'm Alper
+
+### Software Engineering • Autonomous Systems • Robotics
+
+[🇹🇷 Türkçe](#-türkçe) • [🇬🇧 English](#-english)
+
+</div>
+
+---
+
+# 🇹🇷 Türkçe
+
+## 👨‍💻 Hakkımda
 
 🎓 **Kocaeli Üniversitesi Yazılım Mühendisliği** 2. sınıf öğrencisiyim.
-💻 Yazılım geliştirme, robotik ve özellikle **otonom sistemler** üzerine kendimi geliştiriyorum.
 
-Şu anda **Kordsa** bünyesinde staj yapıyor, aynı zamanda **KILAVUZ TAISAT Takımı – İKA Ekibi** içerisinde **Otonomi Algoritma Geliştirici** olarak görev alıyorum.
+🏢 Şu anda **Kordsa** bünyesinde staj yapıyorum.
 
----
+🤖 Aynı zamanda **KILAVUZ TAISAT – İKA Ekibi** içerisinde **Otonomi Algoritma Geliştirici** olarak görev alıyorum.
 
-## 🚀 Hakkımda
+🚀 Özellikle **otonom sistemler, robotik ve ROS 2** üzerine kendimi geliştiriyorum.
 
-* 🎓 Kocaeli Üniversitesi — Yazılım Mühendisliği
-* 🏢 Kordsa — Stajyer
-* 🤖 KILAVUZ TAISAT — İKA Ekibi / Otonomi Algoritma Geliştirici
-* 🧭 Otonom sistemler, robotik ve ROS 2 üzerine çalışıyorum
-* 🛠️ Nav2, MoveIt 2 ve robot simülasyonlarıyla ilgileniyorum
-* 🏭 Otonom AGV'ler ve robotik sistemlerin birlikte çalıştığı **Dark Factory** simülasyonları geliştiriyorum
-* 🌱 Sürekli yeni teknolojiler öğrenmeye ve gerçek dünya problemleri üzerinde çalışmaya odaklanıyorum
+### 🧠 İlgi Alanlarım
+
+`Autonomous Systems` • `ROS 2` • `Robotics` • `AGV` • `Navigation` • `Industrial Robotics`
 
 ---
 
-## 🤖 Robotics & Autonomous Systems
+## 🛠️ Teknolojiler
 
-Otonom sistemler alanında özellikle **ROS 2** ekosistemi üzerine çalışıyorum.
+**Programlama**
 
-```text
-ROS 2
-├── Navigation
-│   └── Nav2
-├── Motion Planning
-│   └── MoveIt 2
-├── Autonomous Mobile Robots
-│   └── AGV Systems
-├── Sensor & Safety Systems
-└── Simulation
-```
+`Python` • `C#` • `JavaScript`
 
-İlgi alanlarım arasında:
+**Robotik**
 
-* 🗺️ Otonom navigasyon
-* 🤖 Mobil robotlar ve AGV sistemleri
-* 🦾 Robot kol sistemleri
-* 🧠 Otonomi algoritmaları
-* 📡 Sensör verilerinin işlenmesi
+`ROS 2` • `Nav2` • `MoveIt 2`
 
-bulunuyor.
-
----
-
-## 💻 Teknolojiler
-
-### Programlama Dilleri
-
-`Python` • `C#` • `JavaScript` • `SQL`
-
-### Web
+**Web**
 
 `HTML` • `CSS` • `JavaScript`
 
-### Veritabanı
+**Veritabanı**
 
 `SQL` • `MySQL`
 
-### Robotik
+**Ortam**
 
-`ROS 2` • `Nav2` • `MoveIt 2`
+`Linux` • `Ubuntu` • `Git` • `GitHub`
+
+---
+
+## 🚀 Öne Çıkan Projeler
+
+### 🏭 Dark Factory Simulation
+
+ROS 2 tabanlı; **otonom AGV'ler ve sabit robot kollarının** birlikte çalıştığı akıllı fabrika simülasyonu.
+
+`ROS 2` `Nav2` `MoveIt 2` `Python`
+
+### 🚆 RailwayAPP
+
+Uluslararası demiryolu operasyonlarını modellemek için geliştirilmiş **C# ve MySQL tabanlı** masaüstü yönetim sistemi.
+
+`C#` `Windows Forms` `MySQL` `SQL`
+
+### ✈️ Plane Ticket Reservation System
+
+Uçuş, kullanıcı ve rezervasyon yönetimini içeren **C# ve SQL Server tabanlı** uçak bileti rezervasyon sistemi.
+
+`C#` `SQL Server` `OOP` `.NET`
 
 ---
 
@@ -71,45 +78,29 @@ bulunuyor.
 
 ## 👨‍💻 About Me
 
-Hi! I'm **Alper**, a second-year **Software Engineering student at Kocaeli University** with a strong interest in software development, robotics, and autonomous systems.
+🎓 I'm a second-year **Software Engineering student at Kocaeli University**.
 
-I am currently completing an internship at **Kordsa** while also working as an **Autonomy Algorithm Developer** in the **UGV (Unmanned Ground Vehicle) Team of KILAVUZ TAISAT**.
+🏢 Currently working as an intern at **Kordsa**.
 
-My main focus is developing autonomous robotic systems using **ROS 2**, particularly navigation, motion planning, AGV systems, and robotics simulation.
+🤖 I'm also an **Autonomy Algorithm Developer** in the **UGV Team at KILAVUZ TAISAT**.
 
----
+🚀 My main interests are **autonomous systems, robotics and ROS 2**.
 
-## 🔭 Currently Working On
+### 🧠 Interests
 
-* 🤖 Autonomous robotic systems with **ROS 2**
-* 🗺️ Autonomous navigation using **Nav2**
-* 🦾 Robotic motion planning with **MoveIt 2**
-* 🚗 Autonomous Guided Vehicles (AGVs)
-* 📡 Sensor monitoring 
-
----
-
-## 🧠 Areas of Interest
-
-```text
-Autonomous Systems
-      │
-      ├── ROS 2
-      ├── Autonomous Navigation
-      ├── AGV Systems
-      ├── Robotic Arms
-      ├── Motion Planning
-      ├── Sensor Systems
-      └── Industrial Robotics
-```
+`Autonomous Systems` • `ROS 2` • `Robotics` • `AGV` • `Navigation` • `Industrial Robotics`
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages**
+**Programming**
 
-`Python` • `C#` • `JavaScript` • `SQL`
+`Python` • `C#` • `JavaScript`
+
+**Robotics**
+
+`ROS 2` • `Nav2` • `MoveIt 2`
 
 **Web**
 
@@ -119,37 +110,50 @@ Autonomous Systems
 
 `SQL` • `MySQL`
 
-**Robotics**
-
-`ROS 2` • `Nav2` • `MoveIt 2`
-
 **Environment**
 
-`Linux` • `Ubuntu`
+`Linux` • `Ubuntu` • `Git` • `GitHub`
 
 ---
 
-## 🎯 Current Focus
+## 🚀 Featured Projects
 
-> Building intelligent autonomous systems that combine **software engineering, robotics and real-world problem solving.**
+### 🏭 Dark Factory Simulation
 
-```python
-class Alper:
-    def __init__(self):
-        self.education = "Software Engineering @ Kocaeli University"
-        self.role = "Autonomy Algorithm Developer"
-        self.interests = [
-            "Autonomous Systems",
-            "ROS 2",
-            "Robotics",
-            "AGV",
-            "Artificial Intelligence"
-        ]
+A ROS 2-based smart factory simulation where **autonomous AGVs and robotic arms** operate together.
 
-    def current_goal(self):
-        return "Build. Learn. Improve. Repeat."
-```
+`ROS 2` `Nav2` `MoveIt 2` `Python`
+
+### 🚆 RailwayAPP
+
+A **C# and MySQL-based** desktop management system designed to model international railway operations.
+
+`C#` `Windows Forms` `MySQL` `SQL`
+
+### ✈️ Plane Ticket Reservation System
+
+A **C# and SQL Server-based** airline reservation system for managing flights, users and reservations.
+
+`C#` `SQL Server` `OOP` `.NET`
 
 ---
 
-⭐ **Thanks for visiting my GitHub profile!**
+<div align="center">
+
+## 🌐 Connect With Me
+
+<a href="https://www.linkedin.com/in/alper-nafiz-alp/">
+  <img src="https://img.shields.io/badge/LinkedIn-Alper%20Nafiz%20Alp-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
+<a href="https://www.instagram.com/codelanddd/">
+  <img src="https://img.shields.io/badge/Instagram-codelanddd-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
+</a>
+<a href="https://medium.com/@alpernafizalp12">
+  <img src="https://img.shields.io/badge/Medium-@alpernafizalp12-000000?style=for-the-badge&logo=medium&logoColor=white">
+</a>
+
+<br><br>
+
+⭐ **Thanks for visiting my profile!**
+
+</div>
