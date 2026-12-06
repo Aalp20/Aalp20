@@ -63,7 +63,7 @@ Otonom sistemler ve robotik alanına odaklanan bir Yazılım Mühendisliği öğ
 
 ## 📫 Bana Ulaşın
 
-💼 LinkedIn: [Alper Nafiz Alp]((https://www.linkedin.com/in/alper-nafiz-alp/))
+💼 LinkedIn: [(https://www.linkedin.com/in/alper-nafiz-alp/)]((https://www.linkedin.com/in/alper-nafiz-alp/))
 
 📧 E-posta: [alpernafizalp20@gmail.com](alpernafizalp20@gmail.com)
 
