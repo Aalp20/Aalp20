@@ -60,13 +60,10 @@ Otonom sistemler ve robotik alanına odaklanan bir Yazılım Mühendisliği öğ
 🤖 **KILAVUZ TAISAT – İKA Ekibi** — Otonomi Algoritma Geliştirici (önceki görev)
 
 ---
-
 ## 📫 Bana Ulaşın
 
-💼 LinkedIn: [(https://www.linkedin.com/in/alper-nafiz-alp/)]((https://www.linkedin.com/in/alper-nafiz-alp/))
-
-📧 E-posta: [alpernafizalp20@gmail.com](alpernafizalp20@gmail.com)
-
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alper-nafiz-alp/)
+[![Gmail](https://img.shields.io/badge/-alpernafizalp20@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:alpernafizalp20@gmail.com)
 ---
 
 # 🇬🇧 English
