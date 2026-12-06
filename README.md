@@ -101,9 +101,7 @@ I'm currently improving my skills in autonomous systems and robotics, mainly foc
 <a href="https://www.linkedin.com/in/alper-nafiz-alp/">
   <img src="https://img.shields.io/badge/LinkedIn-Alper%20Nafiz%20Alp-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
-<a href="https://www.instagram.com/codelanddd/">
-  <img src="https://img.shields.io/badge/Instagram-codelanddd-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-</a>
+
 <a href="https://medium.com/@alpernafizalp12">
   <img src="https://img.shields.io/badge/Medium-@alpernafizalp12-000000?style=for-the-badge&logo=medium&logoColor=white">
 </a>
