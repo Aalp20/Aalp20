@@ -20,7 +20,7 @@ Otonom sistemler ve robotik alanına odaklanan bir Yazılım Mühendisliği öğ
 
 💻 **Yazılım Geliştirme:** ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ile hem robotik düğümleri hem de yardımcı araçlar geliştiriyorum.
 
-🗄️ **Web & Veri:** ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ile arayüz ve veri katmanı tarafında çalışıyorum.
+🗄️ **Web & Veri:** ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SSMS](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927) ile arayüz ve veri katmanı tarafında çalışıyorum.
 
 🌱 **Şu an öğreniyorum:** İleri seviye ROS 2 navigasyon yığını, SLAM ve sensör füzyonu
 
