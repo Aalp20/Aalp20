@@ -53,7 +53,7 @@ Otonom sistemler ve robotik alanına odaklanan bir Yazılım Mühendisliği öğ
 
 ✈️ **Tulpar X — TEKNOFEST Savaşan İHA Takımı** — Kurucu
 
-🎓 **Kocaeli Üniversitesi** — Yazılım Mühendisliği, 2. sınıf
+🎓 **Kocaeli Üniversitesi** — Yazılım Mühendisliği, 3. sınıf
 
 🏢 **Kordsa** — Yazılım Stajyeri (tamamlandı)
 
@@ -63,7 +63,7 @@ Otonom sistemler ve robotik alanına odaklanan bir Yazılım Mühendisliği öğ
 ## 📫 Bana Ulaşın
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alper-nafiz-alp/)
-[![Gmail](https://img.shields.io/badge/-alpernafizalp20@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:alpernafizalp20@gmail.com)
+[![Gmail](https://img.shields.io/badge/-alpernafizalp12@hotmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:alpernafizalp12@hotmail.com)
 ---
 
 # 🇬🇧 English
